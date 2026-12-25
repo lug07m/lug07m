@@ -47,6 +47,14 @@ Estudiante de **Ingeniería de Software en la UPC** (Lima, Perú). Desarrollo ap
 - **[Vetalis](https://github.com/1ASI0729-2610-10177-Animatik-Vetalis)**: sistema de gestión veterinaria. Desarrollé los módulos de clientes e inventario en el backend y la vista de comunicación en el frontend (Spring Boot, Angular, MySQL).
 - **[SpotTrack](https://github.com/upc-pre-202610-1asi0730-12144-bytesquad)**: plataforma web para monitorear equipos de gimnasio. Desarrollé el inicio de sesión, el dashboard, la base de la aplicación y secciones de la landing page (Vue.js).
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lug07m/lug07m/output/snake.svg" alt="Serpiente comiéndose mis contribuciones" />
+</p>
+
+<p align="center">
+  <img src="https://gitcard-studio.creativecode.com.co/api/stats?username=lug07m&theme=tokyonight&locale=es" alt="Estadísticas de GitHub" />
+</p>
+
 ## 📫 Contacto
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lug07m@gmail.com)
