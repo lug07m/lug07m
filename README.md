@@ -1,4 +1,4 @@
-# Hola, soy Lui Mathias GMamero iranda👋
+# Hola, soy Lui Mathias Gamero Miranda👋
 
 Estudiante de **Ingeniería de Software en la UPC** (Lima, Perú). Desarrollo aplicaciones web y servicios backend en equipos que trabajan con **Scrum**, llevando cada idea desde el prototipo UX/UI en Figma hasta su despliegue en la nube. Aplico arquitectura de software (DDD, C4) para construir soluciones ordenadas, mantenibles y pensadas para resolver problemas reales.
 
